@@ -43,14 +43,20 @@ public class ShopGUI {
 
     public static class CategoryHolder implements InventoryHolder {
         private final String categoryId;
+        private final int page;
         private final Map<Integer, ShopManager.ShopItem> slotToItem = new HashMap<>();
 
-        public CategoryHolder(String categoryId) {
+        public CategoryHolder(String categoryId, int page) {
             this.categoryId = categoryId;
+            this.page = page;
         }
 
         public String getCategoryId() {
             return categoryId;
+        }
+
+        public int getPage() {
+            return page;
         }
 
         public void setItem(int slot, ShopManager.ShopItem item) {
@@ -136,14 +142,25 @@ public class ShopGUI {
         player.openInventory(inv);
     }
 
-    public static void openCategoryGUI(Player player, CelesShop plugin, ShopManager.ShopCategory category) {
+    public static void openCategoryGUI(Player player, CelesShop plugin, ShopManager.ShopCategory category, int page) {
         ShopManager manager = plugin.getShopManager();
-        CategoryHolder holder = new CategoryHolder(category.id());
-        Inventory inv = Bukkit.createInventory(holder, 54, ShopManager.color(category.name()));
+        int pageSize = 45;
+        int totalPages = Math.max(1, (int) Math.ceil((double) category.items().size() / pageSize));
+        int currentPage = Math.max(0, Math.min(page, totalPages - 1));
+
+        CategoryHolder holder = new CategoryHolder(category.id(), currentPage);
+        Inventory inv = Bukkit.createInventory(
+                holder,
+                54,
+                ShopManager.color(category.name() + " &7(" + (currentPage + 1) + "/" + totalPages + ")")
+        );
+
+        int start = currentPage * pageSize;
+        int end = Math.min(category.items().size(), start + pageSize);
 
         int slot = 0;
-        for (ShopManager.ShopItem item : category.items()) {
-            if (slot >= 45) break;
+        for (int i = start; i < end; i++) {
+            ShopManager.ShopItem item = category.items().get(i);
             List<String> lore = Arrays.asList(
                     ShopManager.color(item.buyPrice() > 0 ? "&7Buy 1: &c$" + manager.formatMoney(item.buyPrice()) : "&7Buy: &8Disabled"),
                     ShopManager.color(item.buyPrice() > 0 ? "&7Buy 64: &c$" + manager.formatMoney(item.buyPrice() * 64) : ""),
@@ -156,7 +173,19 @@ public class ShopGUI {
             slot++;
         }
 
-        inv.setItem(49, makeItem(Material.ARROW, "&c&lBack to Categories", List.of()));
+        ItemStack bar = makeItem(Material.BLACK_STAINED_GLASS_PANE, " ", List.of());
+        for (int i = 45; i < 54; i++) {
+            inv.setItem(i, bar);
+        }
+
+        if (currentPage > 0) {
+            inv.setItem(45, makeItem(Material.ARROW, "&e&lPrevious Page", List.of()));
+        }
+        inv.setItem(49, makeItem(Material.BARRIER, "&c&lBack to Categories", List.of()));
+        if (currentPage < totalPages - 1) {
+            inv.setItem(53, makeItem(Material.ARROW, "&a&lNext Page", List.of()));
+        }
+
         player.openInventory(inv);
     }
 
@@ -164,6 +193,11 @@ public class ShopGUI {
         ShopManager manager = plugin.getShopManager();
         SpawnerHolder holder = new SpawnerHolder();
         Inventory inv = Bukkit.createInventory(holder, 36, ShopManager.color(manager.getSpawnersCategoryName()));
+
+        ItemStack glass = makeItem(Material.GRAY_STAINED_GLASS_PANE, " ", List.of());
+        for (int i = 0; i < inv.getSize(); i++) {
+            inv.setItem(i, glass);
+        }
 
         int[] slots = {10, 11, 12, 14, 15, 16};
         List<ShopManager.SpawnerItem> list = manager.getSpawners();

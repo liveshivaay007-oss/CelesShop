@@ -1,0 +1,27 @@
+name: CelesShop
+version: 1.0.0
+main: fun.celestix.shop.CelesShop
+api-version: '1.21'
+depend: [Vault]
+author: Celestix
+
+commands:
+  shop:
+    description: Open the server shop GUI
+    aliases: [s]
+    usage: /shop
+  sellgui:
+    description: Open the sell GUI to sell items
+    aliases: [sell]
+    usage: /sellgui
+  sellwand:
+    description: Give a Sell Wand to a player
+    usage: /sellwand <player> [uses]
+
+permissions:
+  celesshop.admin:
+    description: Allows giving sell wands and managing CelesShop
+    default: op
+  celesshop.use:
+    description: Allows using shop and sellgui
+    default: true

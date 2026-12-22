@@ -1,0 +1,125 @@
+prefix: "&8[&6Celes&eShop&8] "
+
+sell-wand:
+  name: "&6&lSell Wand &e(Shift + Right Click)"
+  lore:
+    - "&7Shift + Right Click on a chest"
+    - "&7to sell all sellable items inside!"
+    - ""
+    - "&eUses: &a%uses%"
+
+titles:
+  buy-title: "&c&l-$%amount%"
+  buy-subtitle: "&7Purchased &f%amount_items%x %item%"
+  sell-title: "&a&l+$%amount%"
+  sell-subtitle: "&7Sold &f%amount_items% &7items"
+
+categories:
+  blocks:
+    name: "&8&lBuilding Blocks"
+    icon: STONE_BRICKS
+    slot: 10
+    items:
+      STONE: { buy: 12.0, sell: 2.0 }
+      COBBLESTONE: { buy: 6.0, sell: 1.0 }
+      DIRT: { buy: 5.0, sell: 0.8 }
+      GRASS_BLOCK: { buy: 15.0, sell: 2.5 }
+      SAND: { buy: 10.0, sell: 1.5 }
+      GRAVEL: { buy: 10.0, sell: 1.5 }
+      GLASS: { buy: 18.0, sell: 3.0 }
+      OAK_LOG: { buy: 16.0, sell: 3.0 }
+      SPRUCE_LOG: { buy: 16.0, sell: 3.0 }
+      BIRCH_LOG: { buy: 16.0, sell: 3.0 }
+      DARK_OAK_LOG: { buy: 18.0, sell: 3.5 }
+      STONE_BRICKS: { buy: 16.0, sell: 2.5 }
+      OBSIDIAN: { buy: 180.0, sell: 35.0 }
+      QUARTZ_BLOCK: { buy: 95.0, sell: 18.0 }
+      WHITE_CONCRETE: { buy: 22.0, sell: 4.0 }
+      BLACK_CONCRETE: { buy: 22.0, sell: 4.0 }
+
+  ores:
+    name: "&b&lOres & Minerals"
+    icon: DIAMOND
+    slot: 12
+    items:
+      COAL: { buy: 25.0, sell: 5.0 }
+      RAW_IRON: { buy: 45.0, sell: 10.0 }
+      IRON_INGOT: { buy: 60.0, sell: 14.0 }
+      RAW_GOLD: { buy: 70.0, sell: 16.0 }
+      GOLD_INGOT: { buy: 90.0, sell: 20.0 }
+      REDSTONE: { buy: 20.0, sell: 4.0 }
+      LAPIS_LAZULI: { buy: 25.0, sell: 5.0 }
+      EMERALD: { buy: 180.0, sell: 40.0 }
+      DIAMOND: { buy: 450.0, sell: 95.0 }
+      NETHERITE_SCRAP: { buy: 1600.0, sell: 350.0 }
+      NETHERITE_INGOT: { buy: 7500.0, sell: 1600.0 }
+
+  farming:
+    name: "&a&lFarming & Food"
+    icon: WHEAT
+    slot: 14
+    items:
+      WHEAT: { buy: 18.0, sell: 3.5 }
+      CARROT: { buy: 14.0, sell: 2.5 }
+      POTATO: { buy: 14.0, sell: 2.5 }
+      SUGAR_CANE: { buy: 16.0, sell: 3.0 }
+      MELON_SLICE: { buy: 10.0, sell: 1.5 }
+      PUMPKIN: { buy: 28.0, sell: 5.5 }
+      CACTUS: { buy: 18.0, sell: 3.5 }
+      BAMBOO: { buy: 8.0, sell: 1.0 }
+      NETHER_WART: { buy: 32.0, sell: 6.5 }
+      COOKED_BEEF: { buy: 45.0, sell: 8.0 }
+      GOLDEN_CARROT: { buy: 90.0, sell: 15.0 }
+
+  mob_drops:
+    name: "&c&lMob Drops"
+    icon: ENDER_PEARL
+    slot: 16
+    items:
+      ROTTEN_FLESH: { buy: 12.0, sell: 2.0 }
+      BONE: { buy: 18.0, sell: 3.5 }
+      STRING: { buy: 16.0, sell: 3.0 }
+      SPIDER_EYE: { buy: 22.0, sell: 4.5 }
+      GUNPOWDER: { buy: 35.0, sell: 7.5 }
+      ENDER_PEARL: { buy: 85.0, sell: 18.0 }
+      BLAZE_ROD: { buy: 110.0, sell: 24.0 }
+      SLIME_BALL: { buy: 45.0, sell: 9.0 }
+      LEATHER: { buy: 30.0, sell: 6.0 }
+
+  gear:
+    name: "&d&lTools & Gear"
+    icon: DIAMOND_PICKAXE
+    slot: 20
+    items:
+      TORCH: { buy: 8.0, sell: 1.0 }
+      ARROW: { buy: 6.0, sell: 1.0 }
+      SHIELD: { buy: 120.0, sell: 20.0 }
+      IRON_PICKAXE: { buy: 220.0, sell: 35.0 }
+      DIAMOND_PICKAXE: { buy: 1600.0, sell: 250.0 }
+      DIAMOND_SWORD: { buy: 1100.0, sell: 180.0 }
+      ELYTRA: { buy: 25000.0, sell: 3000.0 }
+      TOTEM_OF_UNDYING: { buy: 12000.0, sell: 1500.0 }
+
+spawners:
+  category-name: "&5&lSpawners"
+  category-icon: SPAWNER
+  category-slot: 24
+  items:
+    ZOMBIE:
+      name: "&aZombie Spawner"
+      price: 150000.0
+    SKELETON:
+      name: "&fSkeleton Spawner"
+      price: 200000.0
+    SPIDER:
+      name: "&8Spider Spawner"
+      price: 175000.0
+    CREEPER:
+      name: "&2Creeper Spawner"
+      price: 350000.0
+    ENDERMAN:
+      name: "&5Enderman Spawner"
+      price: 600000.0
+    IRON_GOLEM:
+      name: "&f&lIron Golem Spawner"
+      price: 1500000.0

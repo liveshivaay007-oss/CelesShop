@@ -21,89 +21,212 @@ categories:
     slot: 10
     items:
       STONE: { buy: 12.0, sell: 2.0 }
+      GRANITE: { buy: 12.0, sell: 2.0 }
+      DIORITE: { buy: 12.0, sell: 2.0 }
+      ANDESITE: { buy: 12.0, sell: 2.0 }
+      DEEPSLATE: { buy: 16.0, sell: 3.0 }
+      COBBLED_DEEPSLATE: { buy: 14.0, sell: 2.5 }
       COBBLESTONE: { buy: 6.0, sell: 1.0 }
       DIRT: { buy: 5.0, sell: 0.8 }
+      COARSE_DIRT: { buy: 8.0, sell: 1.2 }
+      ROOTED_DIRT: { buy: 10.0, sell: 1.5 }
+      MUD: { buy: 10.0, sell: 1.5 }
       GRASS_BLOCK: { buy: 15.0, sell: 2.5 }
+      PODZOL: { buy: 18.0, sell: 3.0 }
+      MYCELIUM: { buy: 25.0, sell: 4.5 }
       SAND: { buy: 10.0, sell: 1.5 }
+      RED_SAND: { buy: 14.0, sell: 2.2 }
       GRAVEL: { buy: 10.0, sell: 1.5 }
+      CLAY: { buy: 18.0, sell: 3.0 }
       GLASS: { buy: 18.0, sell: 3.0 }
+      TINTED_GLASS: { buy: 35.0, sell: 6.0 }
       OAK_LOG: { buy: 16.0, sell: 3.0 }
       SPRUCE_LOG: { buy: 16.0, sell: 3.0 }
       BIRCH_LOG: { buy: 16.0, sell: 3.0 }
+      JUNGLE_LOG: { buy: 18.0, sell: 3.2 }
+      ACACIA_LOG: { buy: 18.0, sell: 3.2 }
       DARK_OAK_LOG: { buy: 18.0, sell: 3.5 }
+      MANGROVE_LOG: { buy: 20.0, sell: 3.8 }
+      CHERRY_LOG: { buy: 22.0, sell: 4.0 }
+      CRIMSON_STEM: { buy: 24.0, sell: 4.5 }
+      WARPED_STEM: { buy: 24.0, sell: 4.5 }
       STONE_BRICKS: { buy: 16.0, sell: 2.5 }
+      SMOOTH_STONE: { buy: 16.0, sell: 2.5 }
+      BRICKS: { buy: 28.0, sell: 5.0 }
+      PRISMARINE: { buy: 45.0, sell: 8.0 }
+      DARK_PRISMARINE: { buy: 60.0, sell: 11.0 }
+      SEA_LANTERN: { buy: 85.0, sell: 16.0 }
       OBSIDIAN: { buy: 180.0, sell: 35.0 }
+      CRYING_OBSIDIAN: { buy: 260.0, sell: 50.0 }
+      NETHERRACK: { buy: 6.0, sell: 1.0 }
+      NETHER_BRICKS: { buy: 22.0, sell: 4.0 }
+      GLOWSTONE: { buy: 55.0, sell: 10.0 }
       QUARTZ_BLOCK: { buy: 95.0, sell: 18.0 }
+      END_STONE: { buy: 25.0, sell: 4.5 }
+      PURPUR_BLOCK: { buy: 45.0, sell: 8.5 }
       WHITE_CONCRETE: { buy: 22.0, sell: 4.0 }
       BLACK_CONCRETE: { buy: 22.0, sell: 4.0 }
+      TERRACOTTA: { buy: 18.0, sell: 3.2 }
+      PACKED_ICE: { buy: 30.0, sell: 5.5 }
+      BLUE_ICE: { buy: 120.0, sell: 22.0 }
 
   ores:
     name: "&b&lOres & Minerals"
     icon: DIAMOND
-    slot: 12
+    slot: 11
     items:
       COAL: { buy: 25.0, sell: 5.0 }
+      CHARCOAL: { buy: 20.0, sell: 4.0 }
+      RAW_COPPER: { buy: 22.0, sell: 4.5 }
+      COPPER_INGOT: { buy: 30.0, sell: 6.0 }
       RAW_IRON: { buy: 45.0, sell: 10.0 }
       IRON_INGOT: { buy: 60.0, sell: 14.0 }
       RAW_GOLD: { buy: 70.0, sell: 16.0 }
       GOLD_INGOT: { buy: 90.0, sell: 20.0 }
       REDSTONE: { buy: 20.0, sell: 4.0 }
       LAPIS_LAZULI: { buy: 25.0, sell: 5.0 }
+      AMETHYST_SHARD: { buy: 35.0, sell: 7.0 }
+      QUARTZ: { buy: 30.0, sell: 6.0 }
       EMERALD: { buy: 180.0, sell: 40.0 }
       DIAMOND: { buy: 450.0, sell: 95.0 }
+      ANCIENT_DEBRIS: { buy: 1400.0, sell: 300.0 }
       NETHERITE_SCRAP: { buy: 1600.0, sell: 350.0 }
       NETHERITE_INGOT: { buy: 7500.0, sell: 1600.0 }
 
   farming:
     name: "&a&lFarming & Food"
     icon: WHEAT
-    slot: 14
+    slot: 12
     items:
       WHEAT: { buy: 18.0, sell: 3.5 }
+      WHEAT_SEEDS: { buy: 5.0, sell: 0.8 }
       CARROT: { buy: 14.0, sell: 2.5 }
       POTATO: { buy: 14.0, sell: 2.5 }
+      BAKED_POTATO: { buy: 22.0, sell: 4.0 }
+      BEETROOT: { buy: 14.0, sell: 2.5 }
       SUGAR_CANE: { buy: 16.0, sell: 3.0 }
       MELON_SLICE: { buy: 10.0, sell: 1.5 }
+      MELON: { buy: 45.0, sell: 8.5 }
       PUMPKIN: { buy: 28.0, sell: 5.5 }
       CACTUS: { buy: 18.0, sell: 3.5 }
       BAMBOO: { buy: 8.0, sell: 1.0 }
+      COCOA_BEANS: { buy: 16.0, sell: 3.0 }
+      SWEET_BERRIES: { buy: 14.0, sell: 2.5 }
+      GLOW_BERRIES: { buy: 20.0, sell: 3.8 }
       NETHER_WART: { buy: 32.0, sell: 6.5 }
-      COOKED_BEEF: { buy: 45.0, sell: 8.0 }
+      APPLE: { buy: 16.0, sell: 3.0 }
+      GOLDEN_APPLE: { buy: 650.0, sell: 120.0 }
       GOLDEN_CARROT: { buy: 90.0, sell: 15.0 }
+      COOKED_BEEF: { buy: 45.0, sell: 8.0 }
+      COOKED_PORKCHOP: { buy: 45.0, sell: 8.0 }
+      COOKED_CHICKEN: { buy: 35.0, sell: 6.0 }
+      COOKED_MUTTON: { buy: 38.0, sell: 6.5 }
+      COOKED_SALMON: { buy: 36.0, sell: 6.2 }
+      BREAD: { buy: 24.0, sell: 4.2 }
+      HONEY_BOTTLE: { buy: 40.0, sell: 7.5 }
 
   mob_drops:
     name: "&c&lMob Drops"
     icon: ENDER_PEARL
-    slot: 16
+    slot: 13
     items:
       ROTTEN_FLESH: { buy: 12.0, sell: 2.0 }
       BONE: { buy: 18.0, sell: 3.5 }
+      BONE_MEAL: { buy: 10.0, sell: 1.8 }
       STRING: { buy: 16.0, sell: 3.0 }
       SPIDER_EYE: { buy: 22.0, sell: 4.5 }
       GUNPOWDER: { buy: 35.0, sell: 7.5 }
       ENDER_PEARL: { buy: 85.0, sell: 18.0 }
+      ENDER_EYE: { buy: 220.0, sell: 45.0 }
       BLAZE_ROD: { buy: 110.0, sell: 24.0 }
+      BLAZE_POWDER: { buy: 60.0, sell: 12.0 }
+      MAGMA_CREAM: { buy: 75.0, sell: 16.0 }
+      GHAST_TEAR: { buy: 160.0, sell: 35.0 }
       SLIME_BALL: { buy: 45.0, sell: 9.0 }
       LEATHER: { buy: 30.0, sell: 6.0 }
+      FEATHER: { buy: 20.0, sell: 4.0 }
+      INK_SAC: { buy: 18.0, sell: 3.5 }
+      GLOW_INK_SAC: { buy: 35.0, sell: 7.0 }
+      PHANTOM_MEMBRANE: { buy: 140.0, sell: 30.0 }
+      PRISMARINE_SHARD: { buy: 35.0, sell: 7.5 }
+      PRISMARINE_CRYSTALS: { buy: 45.0, sell: 9.5 }
+      SHULKER_SHELL: { buy: 1200.0, sell: 260.0 }
+
+  redstone_tech:
+    name: "&4&lRedstone & Utility"
+    icon: REDSTONE
+    slot: 14
+    items:
+      REDSTONE_TORCH: { buy: 28.0, sell: 5.0 }
+      REPEATER: { buy: 75.0, sell: 14.0 }
+      COMPARATOR: { buy: 180.0, sell: 35.0 }
+      PISTON: { buy: 120.0, sell: 22.0 }
+      STICKY_PISTON: { buy: 180.0, sell: 34.0 }
+      OBSERVER: { buy: 160.0, sell: 30.0 }
+      HOPPER: { buy: 380.0, sell: 70.0 }
+      DROPPER: { buy: 90.0, sell: 16.0 }
+      DISPENSER: { buy: 140.0, sell: 26.0 }
+      RAIL: { buy: 45.0, sell: 8.0 }
+      POWERED_RAIL: { buy: 140.0, sell: 26.0 }
+      TNT: { buy: 240.0, sell: 45.0 }
+      CHEST: { buy: 90.0, sell: 15.0 }
+      BARREL: { buy: 80.0, sell: 14.0 }
+      CRAFTING_TABLE: { buy: 35.0, sell: 6.0 }
+      FURNACE: { buy: 60.0, sell: 10.0 }
+      BLAST_FURNACE: { buy: 350.0, sell: 65.0 }
+      SMOKER: { buy: 250.0, sell: 45.0 }
+      ANVIL: { buy: 2200.0, sell: 400.0 }
+      ENCHANTING_TABLE: { buy: 3500.0, sell: 650.0 }
 
   gear:
     name: "&d&lTools & Gear"
     icon: DIAMOND_PICKAXE
-    slot: 20
+    slot: 15
     items:
       TORCH: { buy: 8.0, sell: 1.0 }
       ARROW: { buy: 6.0, sell: 1.0 }
       SHIELD: { buy: 120.0, sell: 20.0 }
+      BOW: { buy: 140.0, sell: 25.0 }
+      CROSSBOW: { buy: 260.0, sell: 45.0 }
+      FISHING_ROD: { buy: 110.0, sell: 20.0 }
+      FLINT_AND_STEEL: { buy: 80.0, sell: 14.0 }
+      BUCKET: { buy: 190.0, sell: 35.0 }
+      WATER_BUCKET: { buy: 220.0, sell: 40.0 }
+      LAVA_BUCKET: { buy: 260.0, sell: 48.0 }
       IRON_PICKAXE: { buy: 220.0, sell: 35.0 }
+      IRON_AXE: { buy: 220.0, sell: 35.0 }
+      IRON_SWORD: { buy: 160.0, sell: 25.0 }
       DIAMOND_PICKAXE: { buy: 1600.0, sell: 250.0 }
+      DIAMOND_AXE: { buy: 1600.0, sell: 250.0 }
       DIAMOND_SWORD: { buy: 1100.0, sell: 180.0 }
+      DIAMOND_HELMET: { buy: 2400.0, sell: 380.0 }
+      DIAMOND_CHESTPLATE: { buy: 3800.0, sell: 600.0 }
+      DIAMOND_LEGGINGS: { buy: 3400.0, sell: 540.0 }
+      DIAMOND_BOOTS: { buy: 2000.0, sell: 320.0 }
       ELYTRA: { buy: 25000.0, sell: 3000.0 }
       TOTEM_OF_UNDYING: { buy: 12000.0, sell: 1500.0 }
+
+  misc_nature:
+    name: "&2&lNature & Misc"
+    icon: OAK_SAPLING
+    slot: 16
+    items:
+      OAK_SAPLING: { buy: 20.0, sell: 3.5 }
+      SPRUCE_SAPLING: { buy: 20.0, sell: 3.5 }
+      BIRCH_SAPLING: { buy: 20.0, sell: 3.5 }
+      CHERRY_SAPLING: { buy: 35.0, sell: 6.0 }
+      VINES: { buy: 18.0, sell: 3.0 }
+      LILY_PAD: { buy: 24.0, sell: 4.0 }
+      MOSS_BLOCK: { buy: 28.0, sell: 5.0 }
+      SPONGE: { buy: 1800.0, sell: 350.0 }
+      EXPERIENCE_BOTTLE: { buy: 120.0, sell: 20.0 }
+      NAME_TAG: { buy: 950.0, sell: 150.0 }
+      SADDLE: { buy: 800.0, sell: 120.0 }
 
 spawners:
   category-name: "&5&lSpawners"
   category-icon: SPAWNER
-  category-slot: 24
+  category-slot: 22
   items:
     ZOMBIE:
       name: "&aZombie Spawner"
